@@ -1,0 +1,14 @@
+{
+  "name": "gastercat-mods",
+  "description": "gastercat's own Claude Code mods",
+  "owner": {
+    "name": "gastercat"
+  },
+  "plugins": [
+    {
+      "name": "clawd-readable-text",
+      "source": "./clawd-readable-text",
+      "description": "Patch for the Clawd Library theme: a translucent box behind Claude's replies and tool results, with a /clawd-veil palette"
+    }
+  ]
+}

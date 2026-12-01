@@ -1,0 +1,1 @@
+{ "name": "clawd-readable-text", "version": "0.2.0", "description": "Patch for the Clawd Library theme: a semi-transparent box behind Claude's replies and tool results, with a palette to pick its color", "types": "./types/index.d.ts" }
